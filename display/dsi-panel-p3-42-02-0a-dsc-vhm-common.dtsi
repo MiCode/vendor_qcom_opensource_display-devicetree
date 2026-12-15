@@ -1,0 +1,186 @@
+mi,mdss-dsi-dimmingon-command = [
+	15 00 00 00 00 00 02 53 28
+];
+mi,mdss-dsi-dimmingon-command-state = "dsi_hs_mode";
+mi,mdss-dsi-dimmingoff-command = [
+	15 00 00 00 00 00 02 53 20
+];
+mi,mdss-dsi-dimmingoff-command-state = "dsi_hs_mode";
+
+qcom,mdss-dsi-off-command = [
+	05 00 00 00 1E 00 01 28
+	05 00 00 00 78 00 01 10
+];
+qcom,mdss-dsi-off-command-state = "dsi_hs_mode";
+
+mi,mdss-dsi-hbm-on-command = [
+	39 00 00 00 00 00 03 51 34 BC
+];
+mi,mdss-dsi-hbm-on-command-state = "dsi_hs_mode";
+
+mi,mdss-dsi-hbm-off-command = [
+	39 00 00 00 00 00 03 51 15 54
+];
+/* <mipi_address  update_index  update_length> */
+mi,mdss-dsi-hbm-off-command-update = <0x51 0 2>;
+mi,mdss-dsi-hbm-off-command-state = "dsi_hs_mode";
+
+mi,mdss-dsi-dc-demura-under-60nit-command = [
+	39 00 00 40 00 00 06 F0 55 AA 52 08 00
+	15 00 00 40 00 00 02 6F 31
+	15 00 00 40 00 00 02 C0 00
+	39 00 00 40 00 00 13 A3 81 02 5F 02 5F 02 04 B5 02 03 00 03 00 00 00 00 00 00
+	15 00 00 40 00 00 02 6F 12
+	39 00 00 40 00 00 0E A3 01 00 9D 00 00 AA 00 00 00 00 00 00 00
+	15 00 00 40 00 00 02 6F 53
+	39 00 00 40 00 00 0E A3 02 04 B5 02 03 00 0C 00 00 00 00 00 00
+	15 00 00 40 00 00 02 6F 60
+	39 00 00 40 00 00 0E A3 01 00 9D 00 00 AA 00 00 00 00 00 00 00
+	39 00 00 40 00 00 06 F0 55 AA 52 08 04
+	15 00 00 40 00 00 02 6F 02
+	39 00 00 40 00 00 03 B5 00 03
+	15 00 00 00 00 00 02 9D AA
+];
+mi,mdss-dsi-dc-demura-under-60nit-command-state = "dsi_hs_mode";
+
+mi,mdss-dsi-dc-demura-over-60nit-command = [
+	39 00 00 40 00 00 06 F0 55 AA 52 08 00
+	15 00 00 40 00 00 02 6F 31
+	15 00 00 40 00 00 02 C0 00
+	39 00 00 40 00 00 13 A3 81 02 5F 02 5F 02 04 B5 02 03 00 03 00 00 00 00 00 00
+	15 00 00 40 00 00 02 6F 12
+	39 00 00 40 00 00 0E A3 01 00 9D 00 00 AA 00 00 00 00 00 00 00
+	15 00 00 40 00 00 02 6F 53
+	39 00 00 40 00 00 0E A3 02 04 B5 02 03 00 0C 00 00 00 00 00 00
+	15 00 00 40 00 00 02 6F 60
+	39 00 00 40 00 00 0E A3 01 00 9D 00 00 AA 00 00 00 00 00 00 00
+	39 00 00 40 00 00 06 F0 55 AA 52 08 04
+	15 00 00 40 00 00 02 6F 02
+	39 00 00 40 00 00 03 B5 00 0C
+	15 00 00 00 00 00 02 9D AA
+];
+mi,mdss-dsi-dc-demura-over-60nit-command-state = "dsi_hs_mode";
+
+mi,mdss-dsi-pwm-demura-under-60nit-command = [
+	39 00 00 40 00 00 06 F0 55 AA 52 08 00
+	15 00 00 40 00 00 02 6F 31
+	15 00 00 40 00 00 02 C0 02
+	39 00 00 40 00 00 13 A3 81 02 5F 02 5F 02 04 B5 02 03 00 12 00 00 00 00 00 00
+	15 00 00 40 00 00 02 6F 12
+	39 00 00 40 00 00 0E A3 01 00 9D 00 00 AA 00 00 00 00 00 00 00
+	15 00 00 40 00 00 02 6F 53
+	39 00 00 40 00 00 0E A3 02 04 B5 02 03 00 24 00 00 00 00 00 00
+	15 00 00 40 00 00 02 6F 60
+	39 00 00 40 00 00 0E A3 01 00 9D 00 00 AA 00 00 00 00 00 00 00
+	39 00 00 40 00 00 06 F0 55 AA 52 08 04
+	15 00 00 40 00 00 02 6F 02
+	39 00 00 40 00 00 03 B5 00 12
+	15 00 00 00 00 00 02 9D AA
+];
+mi,mdss-dsi-pwm-demura-under-60nit-command-state = "dsi_hs_mode";
+
+mi,mdss-dsi-pwm-demura-over-60nit-command = [
+	39 00 00 40 00 00 06 F0 55 AA 52 08 00
+	15 00 00 40 00 00 02 6F 31
+	15 00 00 40 00 00 02 C0 02
+	39 00 00 40 00 00 13 A3 81 02 5F 02 5F 02 04 B5 02 03 00 12 00 00 00 00 00 00
+	15 00 00 40 00 00 02 6F 12
+	39 00 00 40 00 00 0E A3 01 00 9D 00 00 AA 00 00 00 00 00 00 00
+	15 00 00 40 00 00 02 6F 53
+	39 00 00 40 00 00 0E A3 02 04 B5 02 03 00 24 00 00 00 00 00 00
+	15 00 00 40 00 00 02 6F 60
+	39 00 00 40 00 00 0E A3 01 00 9D 00 00 AA 00 00 00 00 00 00 00
+	39 00 00 40 00 00 06 F0 55 AA 52 08 04
+	15 00 00 40 00 00 02 6F 02
+	39 00 00 40 00 00 03 B5 00 24
+	15 00 00 00 00 00 02 9D AA
+];
+mi,mdss-dsi-pwm-demura-over-60nit-command-state = "dsi_hs_mode";
+
+mi,mdss-dsi-dc-on-command = [
+	//DC mode VDC
+	39 00 00 40 00 00 06 F0 55 AA 52 08 08
+	39 00 00 40 00 00 11 B6 09 D7 09 D7 09 D7 09 D7 09 D7 09 D7 09 D7 09 D7
+	15 00 00 40 00 00 02 6F 10
+	39 00 00 40 00 00 11 B6 09 D7 09 D7 09 D7 09 D7 0E 27 0E 27 0E 27 0E 27
+	15 00 00 40 00 00 02 6F 20
+	39 00 00 40 00 00 0F B6 0E 27 0E 27 0E 27 0E 27 0F FF 0F FF 0F FF
+	39 00 00 40 00 00 11 B7 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00
+	15 00 00 40 00 00 02 6F 10
+	39 00 00 40 00 00 11 B7 00 00 00 00 08 00 08 00 08 00 08 00 08 00 08 00
+	15 00 00 40 00 00 02 6F 20
+	39 00 00 00 00 00 0F B7 08 00 08 00 08 00 08 00 08 00 08 00 08 00
+	//Skip Frame Rate
+	39 00 00 40 00 00 06 F0 55 AA 52 08 00
+	15 00 00 40 00 00 02 6F B8
+	39 00 00 40 00 00 09 BA 10 10 00 00 00 01 20 21
+	15 00 00 40 00 00 02 6F C0
+	39 00 00 40 00 00 09 BA 10 10 00 00 00 01 20 21
+	15 00 00 40 00 00 02 6F 5A
+	39 00 00 40 00 00 09 D1 10 10 00 00 00 01 20 21
+	15 00 00 40 00 00 02 6F 31
+	15 00 00 40 00 00 02 C0 00
+	15 00 00 00 00 00 02 2F 30
+];
+mi,mdss-dsi-dc-on-command-state = "dsi_hs_mode";
+
+mi,mdss-dsi-dc-off-command = [
+	//PWM mode VDC
+	39 00 00 40 00 00 06 F0 55 AA 52 08 08
+	39 00 00 40 00 00 11 B6 09 D7 09 D7 09 D7 09 D7 09 D7 09 D7 09 D7 09 D7
+	15 00 00 40 00 00 02 6F 10
+	39 00 00 40 00 00 11 B6 09 D7 09 D7 09 D7 09 D7 0E 27 0E 27 0E 27 0E 27
+	15 00 00 40 00 00 02 6F 20
+	39 00 00 40 00 00 0F B6 0E 27 0E 27 0E 27 0E 27 0F FF 0F FF 0F FF
+	39 00 00 40 00 00 11 B7 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00
+	15 00 00 40 00 00 02 6F 10
+	39 00 00 40 00 00 11 B7 00 00 00 00 08 00 08 00 08 00 08 00 08 00 08 00
+	15 00 00 40 00 00 02 6F 20
+	39 00 00 00 00 00 0F B7 07 08 07 08 07 1C 07 1C 07 3A 07 3A 08 00
+	//Skip Frame Rate
+	39 00 00 40 00 00 06 F0 55 AA 52 08 00
+	15 00 00 40 00 00 02 6F B8
+	39 00 00 40 00 00 09 BA 22 22 22 22 22 22 22 21
+	15 00 00 40 00 00 02 6F C0
+	39 00 00 40 00 00 09 BA 22 22 22 22 22 22 22 21
+	15 00 00 40 00 00 02 6F 5A
+	39 00 00 40 00 00 09 D1 22 22 22 22 22 22 22 21
+	15 00 00 40 00 00 02 6F 31
+	15 00 00 40 00 00 02 C0 02
+	15 00 00 00 00 00 02 2F 32
+];
+mi,mdss-dsi-dc-off-command-state = "dsi_hs_mode";
+
+/*timming common*/
+qcom,mdss-dsi-panel-width = <1220>;
+qcom,mdss-dsi-panel-height = <2656>;
+qcom,mdss-dsi-h-front-porch = <26>;
+qcom,mdss-dsi-h-back-porch = <80>;
+qcom,mdss-dsi-h-pulse-width = <16>;
+qcom,mdss-dsi-v-back-porch = <25>;
+qcom,mdss-dsi-v-front-porch = <53>;
+qcom,mdss-dsi-v-pulse-width = <2>;
+qcom,mdss-dsi-h-sync-pulse = <0>;
+qcom,mdss-dsi-h-sync-skew = <0>;
+
+qcom,mdss-dsi-h-left-border = <0>;
+qcom,mdss-dsi-h-right-border = <0>;
+qcom,mdss-dsi-v-top-border = <0>;
+qcom,mdss-dsi-v-bottom-border = <0>;
+
+
+qcom,mdss-dsi-panel-phy-timings = [00 24 0A 0A 1A 18 0A 0A 09 02 04 00 1E 0F];
+qcom,display-topology = <2 2 1>;
+qcom,default-topology-index = <0>;
+
+/*dsc common*/
+qcom,compression-mode = "dsc";
+qcom,mdss-dsc-version = <0x12>;
+qcom,mdss-dsc-scr-version = <0x0>;
+qcom,mdss-dsc-slice-height = <16>;
+qcom,mdss-dsc-slice-width = <610>;
+qcom,mdss-dsc-slice-per-pkt = <2>;
+qcom,mdss-dsc-bit-per-component = <10>;
+qcom,mdss-dsc-bit-per-pixel = <8>;
+qcom,mdss-dsc-block-prediction-enable;
+qcom,src-chroma-format = <0>; // add in each timing node to enable 4:4:4 mode

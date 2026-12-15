@@ -1,0 +1,175 @@
+&mdss_mdp {
+	dsi_p3_36_02_0b_dsc_cmd: qcom,mdss_dsi_p3_36_02_0b_dsc_cmd {
+		qcom,mdss-dsi-panel-name = "xiaomi p3 36 02 0b cmd mode dsc dsi panel";
+		qcom,mdss-dsi-panel-type = "dsi_cmd_mode";
+		qcom,mdss-dsi-panel-physical-type = "oled";
+		qcom,mdss-dsi-virtual-channel-id = <0>;
+		qcom,mdss-dsi-bpp = <30>;
+		qcom,dsi-ctrl-num = <0>;
+		qcom,dsi-phy-num = <0>;
+		qcom,mdss-dsi-traffic-mode = "burst_mode";
+		qcom,mdss-dsi-bllp-eof-power-mode;
+		qcom,mdss-dsi-bllp-power-mode;
+		qcom,mdss-dsi-lane-0-state;
+		qcom,mdss-dsi-lane-1-state;
+		qcom,mdss-dsi-lane-2-state;
+		qcom,mdss-dsi-lane-3-state;
+		qcom,mdss-dsi-color-order = "rgb_swap_rgb";
+		qcom,mdss-dsi-dma-trigger = "trigger_sw";
+		qcom,mdss-dsi-mdp-trigger = "none";
+		qcom,mdss-dsi-reset-sequence =<1 1>, <0 1>, <1 10>;
+		qcom,mdss-pan-physical-width-dimension = <673>;
+		qcom,mdss-pan-physical-height-dimension = <1466>;
+		qcom,mdss-dsi-te-pin-select = <1>;
+		qcom,mdss-dsi-wr-mem-start = <0x2c>;
+		qcom,mdss-dsi-wr-mem-continue = <0x3c>;
+		qcom,mdss-dsi-te-dcs-command = <1>;
+		qcom,mdss-dsi-tx-eot-append;
+		qcom,mdss-dsi-lp11-init;
+		qcom,mdss-dsi-bl-inverted-dbv;
+		qcom,bl-update-flag = "delay_until_first_frame";
+		qcom,mdss-dsi-panel-hdr-enabled;
+		qcom,mdss-dsi-panel-hdr-color-primaries = <14500 15500 32000
+			17000 15500 30000 8000 3000>;
+		qcom,mdss-dsi-panel-peak-brightness = <32000000>;
+		qcom,mdss-dsi-panel-blackness-level = <3230>;
+		qcom,mdss-dsi-dma-schedule-line = <1>;
+		qcom,mdss-dsi-dma-schedule-window = <50>;
+
+		qcom,spr-pack-type = "pentile";
+		/*
+		 * ###############################################################
+		 * # Pentile SPR phases for SM8850 and later
+		 * ###############################################################
+		 * # RG/BG Type A    BG/RG Type A    GR/GB Type A    GB/GR Type A
+		 * # R B R B ...     B R B R ...      R B R B ...     B R B R ...
+		 * #  G G G G ...     G G G G ...    G G G G ...     G G G G ...
+		 * #
+		 * # RG/BG Type B    BG/RG Type B    GR/GB Type B    GB/GR Type B
+		 * #  G G G G ...     G G G G ...    G G G G ...     G G G G ...
+		 * # R B R B ...     B R B R ...      R B R B ...     B R B R ...
+		 * ###############################################################
+		 */
+		qcom,spr-pentile-pack-type = "BG-RG Type A";
+
+		qcom,mdss-dsi-display-timings {
+			timing@wqhd_normal_120hz_index_00 {
+				#include "dsi-panel-p3-36-02-0b-dsc-cmd-common.dtsi"
+				cell-index = <0>;
+				qcom,mdss-dsi-panel-framerate = <120>;
+				qcom,mdss-dsi-h-sync-skew = <0>;
+
+				qcom,mdss-dsi-timing-switch-command = [
+				];
+				qcom,mdss-dsi-timing-switch-command-state = "dsi_hs_mode";
+
+				qcom,mdss-dsi-on-command = [
+					39 00 00 40 00 00 03 81 01 19
+					39 00 00 40 00 00 05 2A 00 00 04 C3
+					39 00 00 40 00 00 05 2B 00 00 0A 5F
+					39 00 00 40 00 00 03 90 03 43
+					//39 00 00 40 00 00 13 91 89 28 00 10 C2 00 02 32 01 9C 00 08 06 67 05 92 10 E0					
+					// AP SPR
+					39 00 00 40 00 00 06 F0 55 AA 52 08 03
+					15 00 00 40 00 00 02 6F 09
+					39 00 00 40 00 00 07 DE 30 14 25 10 34 25
+					39 00 00 40 00 00 06 F0 55 AA 52 08 07
+					39 00 00 40 00 00 06 B0 84 44 00 00 40                    
+					39 00 00 40 00 00 13 91 AB F0 00 10 C1 00 01 CB 00 73 00 33 06 67 1F B0 11 40					
+					39 00 00 40 00 00 02 26 00
+					39 00 00 40 00 00 02 2F 30
+					39 00 00 40 00 00 02 35 00
+					39 00 00 40 00 00 02 6F 04
+					39 00 00 40 00 00 02 35 00
+					//cmd:TE07_sel_cmd=0x00(Normal)
+					39 00 00 40 00 00 02 6F 14
+					39 00 00 40 00 00 02 35 00
+					39 00 00 40 00 00 03 44 0A 60
+					39 00 00 40 00 00 02 6F 26
+					39 00 00 40 00 00 08 44 00 30 00 30 30 03 A8
+					//en_fskip_abort_dbv_dim=0
+					39 00 00 40 00 00 04 8C 00 00 10
+					//skip_frame_2c_em_update_opt=0;SKIP_SEQ_EM_UPDATE_OPT=1
+					39 00 00 40 00 00 02 6F 06
+					39 00 00 40 00 00 02 6D 08
+					//BCTRL
+					39 00 00 40 00 00 02 53 20
+					//DBV=6142
+					39 00 00 40 00 00 03 51 17 FE
+					//BIST_DBV
+					39 00 00 40 00 00 06 F0 55 AA 52 08 00
+					39 00 00 40 00 00 02 6F 05
+					39 00 00 40 00 00 03 EF 17 FE
+					//idle_dimming_dbv=608
+					39 00 00 40 00 00 02 6F 04
+					39 00 00 40 00 00 03 51 02 60
+					// Sleep Out
+					05 00 00 00 78 00 01 11
+					// Display On
+					05 00 00 00 00 00 01 29
+				];
+				qcom,mdss-dsi-on-command-state = "dsi_lp_mode";
+			};
+		};
+	};
+};
+
+&dsi_p3_36_02_0b_dsc_cmd {
+	qcom,panel-supply-entries = <&dsi_panel_pwr_supply_p3>;
+	qcom,mdss-dsi-bl-pmic-control-type = "bl_ctrl_dcs";
+	qcom,mdss-dsi-bl-min-level = <7>;
+	qcom,mdss-dsi-bl-max-level = <16383>;
+	qcom,bl-dsc-cmd-state = "dsi_hs_mode";
+	qcom,mdss-brightness-max-level = <16383>;
+	qcom,mdss-brightness-init-level = <614>;
+	qcom,platform-reset-gpio = <&tlmm 98 0>;
+	qcom,platform-pmic-reset-gpio = <&tlmm 171 0>;
+
+	mi,panel-id = <0x00005033 0x0042020A>;
+	mi,panel-on-dimming-delay = <120>;
+
+	/* IRQF_ONESHOT | IRQF_TRIGGER_HEIGH */
+	//mi,esd-err-irq-gpio = <&tlmm 87 0x2004>;
+	//mi,esd-err-irq-gpio-flag = <0x2004>;
+
+	//mi,mdss-dsi-panel-wp-read-command = [06 01 00 02 00 00 01 A3];
+	//mi,mdss-dsi-panel-wp-read-command-state = "dsi_hs_mode";
+	//mi,mdss-dsi-panel-wp-read-pre-tx-command = [39 00 00 00 00 00 02 6F 7A];
+	//mi,mdss-dsi-panel-wp-read-pre-tx-command-state = "dsi_hs_mode";
+	//mi,mdss-dsi-panel-wp-read-length = <8>;
+
+	//mi,mdss-dsi-panel-cell-id-read-command = [06 01 00 00 00 00 01 EB];
+	//mi,mdss-dsi-panel-cell-id-read-pre-tx-command = [
+	//	39 00 00 40 00 00 06 F0 55 AA 52 08 00
+	//	39 00 00 00 00 00 02 EA 10];
+	//mi,mdss-dsi-panel-cell-id-read-pre-tx-command-state = "dsi_hs_mode";
+	//mi,mdss-dsi-panel-cell-id-read-command-state = "dsi_hs_mode";
+	//mi,mdss-dsi-panel-cell-id-read-length = <13>;
+
+	//mi,panel-build-id-read-needed;
+	//mi,panel-build-id-read-length = <1>;
+	//mi,mdss-dsi-panel-build-id-read-command = [06 01 00 00 00 00 01 DB];
+	//mi,mdss-dsi-panel-build-id-read-command-state = "dsi_hs_mode";
+
+	//mi,flatmode-status-check-enabled;
+	//mi,mdss-dsi-panel-flatmode-status-command = [
+	//	06 01 00 01 00 00 01 5F
+	//];
+	//mi,mdss-dsi-panel-flatmode-status-command-state = "dsi_hs_mode";
+	//mi,mdss-dsi-panel-flatmode-status-read-length = <1>;
+	//mi,mdss-dsi-panel-flatmode-on-status-value = <0x00>;
+
+	mi,mdss-dsi-fac-bl-max-level = <8191>;
+	mi,mdss-fac-brightness-max-level = <8191>;
+
+	mi,doze-hbm-dbv-level = <412>;
+	mi,doze-lbm-dbv-level = <35>;
+
+	mi,max-brightness-normal = <5460>;
+
+	mi,mdss-dsi-panel-dc-demura-threshold = <607>;
+
+	qcom,ulps-enabled;
+	qcom,dsi-select-clocks = "pll_byte_clk0", "pll_dsi_clk0";
+	qcom,mdss-dsi-clk-strength = <0x88>;
+};
