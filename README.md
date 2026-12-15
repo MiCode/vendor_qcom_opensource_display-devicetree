@@ -5,6 +5,9 @@
 | onyx-v-oss | REDMI Turbo 4 Pro | Android V | LA.VENDOR.15.4.0.r1-15000-r1.0.r1_00044.1 |[onyx-v-oss](https://github.com/MiCode/vendor_qcom_opensource_display-devicetree/tree/onyx-v-oss) |
 | bixi-v-oss | Xiaomi MIX Flip 2 | Android V | LA.VENDOR.15.4.0.r1-10100-r1.0.r1_00025.1 |[bixi-v-oss](https://github.com/MiCode/vendor_qcom_opensource_display-devicetree/tree/bixi-v-oss) |
 | popsicle-w-oss | Xiaomi 17 / Xiaomi 17 Pro / Xiaomi 17 Pro Max | Android W | release-w-qcom-sm8850 |[popsicle-w-oss](https://github.com/MiCode/vendor_qcom_opensource_display-devicetree/tree/popsicle-w-oss) |
+| nezha-w-oss | Xiaomi 17 Ultra | Android W | release-w-qcom-sm8850-P1 |[nezha-w-oss](https://github.com/MiCode/vendor_qcom_opensource_display-devicetree/tree/nezha-w-oss) |
+| myron-w-oss | REDMI K90 Pro Max | Android W | release-w-qcom-sm8850-P11U |[myron-w-oss](https://github.com/MiCode/vendor_qcom_opensource_display-devicetree/tree/myron-w-oss) |
+| byron-w-oss | Xiaomi 17 Max | Android W | release-w-qcom-sm8850_OS3.1 |[byron-w-oss](https://github.com/MiCode/vendor_qcom_opensource_display-devicetree/tree/byron-w-oss) |
 | annibale-w-oss | REDMI K90 / POCO F8 Pro | Android W | LA.VENDOR.15.4.0.r1-15000-r1.0.r1_00044.1 |[annibale-w-oss](https://github.com/MiCode/vendor_qcom_opensource_display-devicetree/tree/annibale-w-oss) |
 | yupei-w-oss | Xiaomi Pad 8 | Android W | LA.VENDOR.15.4.0.r1-15000-r1.0.r1_00044.1 |[yupei-w-oss](https://github.com/MiCode/vendor_qcom_opensource_display-devicetree/tree/yupei-w-oss) |
 | piano-w-oss | Xiaomi Pad 8 Pro | Android W | LA.VENDOR.15.4.0.r1-15000-r1.0.r1_00044.1 |[piano-w-oss](https://github.com/MiCode/vendor_qcom_opensource_display-devicetree/tree/piano-w-oss) |
